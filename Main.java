@@ -9,6 +9,7 @@ public class Main {
         CourseService courseService = new CourseService();
         EnrollmentService enrollmentService = new EnrollmentService();
 
+        // add loop
         while (true) {
             System.out.println("\n1. Add Student");
             System.out.println("2. View Students");
